@@ -29,7 +29,7 @@ Netflix Titles Dataset
 
 ### Top 10 Countries by Number of Netflix Titles
 
-![Top 10 Countries](images/Top%2010%20Countries%20by%20Number%20of%20Netflix%20Titles.png)
+![Top 10 Countries](images/Top%2010%20Countries%20by%20Number%20of%20Netflix%20TitleS.png)
 
 ### Distribution of Release Years
 

@@ -1,22 +1,22 @@
-Netflix Exploratory Data Analysis
+# Netflix Exploratory Data Analysis
 
-Project Overview
+## Project Overview
 This project performs Exploratory Data Analysis (EDA) on the Netflix Titles dataset using Python.
 
-Tools Used
+## Tools Used
 - Python
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
 
-Features
+## Features
 - Data Cleaning
 - Missing Value Analysis
 - Hypothesis Testing
 - Data Visualization
 - Business Insights
 
-Dataset
+## Dataset
 Netflix Titles Dataset
 (https://www.kaggle.com/datasets/shivamb/netflix-shows)
